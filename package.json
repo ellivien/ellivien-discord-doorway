@@ -1,0 +1,10 @@
+{
+  "name": "ellivien-discord-doorway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A bounded, human-approved doorway from an AI companion portal to Discord.",
+  "scripts": {
+    "check": "node --check 'Implementation files/netlify/functions/companion-discord-post.js' && node --test tests/*.test.cjs"
+  },
+  "license": "Apache-2.0"
+}
